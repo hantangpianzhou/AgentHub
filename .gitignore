@@ -27,3 +27,6 @@ desktop.ini
 # 本地构建产物与个人笔记
 publish/
 .workbuddy/
+
+# TeleAgent 运行时记忆数据
+.atomcode/
