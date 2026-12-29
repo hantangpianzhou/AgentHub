@@ -23,6 +23,10 @@
 
 ## 快速开始
 
+### 下载
+
+不想自己构建？直接到 [Releases](https://github.com/hantangpianzhou/AgentHub/releases/latest)（[Gitee Releases](https://gitee.com/hantangpianzhou/AgentHub/releases) 同步）下载最新的单文件 `AgentHub.exe` 双击运行即可。
+
 ### 环境
 
 - Windows 10 / 11
