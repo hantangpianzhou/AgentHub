@@ -31,11 +31,15 @@
 ### 构建
 
 ```powershell
-git clone https://github.com/a380467214-art/AgentHub.git
+git clone https://github.com/hantangpianzhou/AgentHub.git
 cd AgentHub
 dotnet build -c Release
 bin\Release\net10.0-windows\AgentHub.exe
 ```
+
+> 镜像仓库：[Gitee](https://gitee.com/hantangpianzhou/AgentHub)（与 GitHub 同步）
+>
+> 运行测试：`dotnet test tests/AgentHub.Tests`
 
 ### 首次使用
 
