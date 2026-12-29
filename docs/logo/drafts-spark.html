@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentHub Logo 草图 · 星芒类 5 个方向</title>
+<style>
+  :root { --ink:#18181b; --muted:#71717a; --line:#e6e4df; --paper:#f6f5f2; --card:#fff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:14px/1.65 "Segoe UI","Microsoft YaHei",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:1120px; margin:0 auto; padding:38px 28px 56px; }
+  header { display:flex; justify-content:space-between; align-items:baseline; gap:16px; border-bottom:1px solid var(--line); padding-bottom:16px; }
+  h1 { font-size:21px; font-weight:600; margin:0; letter-spacing:.2px; }
+  header p { margin:0; font-size:13px; color:var(--muted); }
+  .pill { font-size:12px; color:#92400e; background:#fef3c7; border-radius:999px; padding:3px 10px; white-space:nowrap; }
+  .lead { margin:22px 0 0; color:#52525b; font-size:13px; max-width:820px; }
+  .lead b { color:var(--ink); font-weight:600; }
+  .grid { margin-top:24px; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px; display:flex; flex-direction:column; }
+  .card.rec { border-color:#d4a373; box-shadow:0 0 0 1px #d4a373 inset; }
+  .head { display:flex; align-items:baseline; justify-content:space-between; gap:8px; margin-bottom:4px; }
+  .head h2 { font-size:15px; font-weight:600; margin:0; }
+  .tag { font-size:11px; border-radius:999px; padding:2px 8px; background:#f4f4f5; color:#52525b; white-space:nowrap; }
+  .card.rec .tag { background:#fdf1e3; color:#9a5b13; }
+  .stage { height:186px; display:flex; align-items:center; justify-content:center; }
+  .sizes { display:flex; align-items:flex-end; justify-content:center; gap:14px; padding:12px 0 10px; border-top:1px dashed #e6e4df; }
+  .sizes figure { margin:0; display:flex; flex-direction:column; align-items:center; gap:4px; font-size:11px; color:var(--muted); }
+  .sizes svg { display:block; }
+  .note { margin:0; font-size:12px; line-height:1.55; color:#52525b; }
+  .note b { color:var(--ink); font-weight:600; }
+  .foot { margin-top:22px; font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>AgentHub Logo 草图 · 星芒类 5 个方向</h1>
+      <p>卡牌方向作废 · 按「当前 Agent 软件品类图标语言」重做</p>
+    </div>
+    <span class="pill">草图 · 待选型</span>
+  </header>
+  <p class="lead">当前 Agent 软件最通用的品类符号是 <b>星芒（四角星 / 星爆）</b>：Claude、Gemini、Copilot、Notion AI 都是它；其次是终端提示符、几何立方体、手。AgentHub 是「宿主」而不是模型本身，所以下面 5 案都在 <b>星芒</b> 上叠加「H / 窗口 / 多星」来避开通用 AI 脸。</p>
+
+  <div class="grid">
+    <div class="card rec">
+      <div class="head"><h2>① H·星</h2><span class="tag">推荐候选</span></div>
+      <div class="stage" id="c3-big"></div>
+      <div class="sizes" id="c3-s"></div>
+      <p class="note"><b>两根圆角竖柱 + 四角星充当横梁</b>：H 是品牌名，星是 Agent 品类符号。16px 仍读成「H」。风险：竖柱与星贴合处需细调，避免看成「中」字。</p>
+    </div>
+
+    <div class="card">
+      <div class="head"><h2>② 星孔方砖</h2><span class="tag">App 范式</span></div>
+      <div class="stage" id="c1-big"></div>
+      <div class="sizes" id="c1-s"></div>
+      <p class="note"><b>实心圆角方砖挖空一颗星</b>：最贴近当下 AI App 图标范式，配色最省事。风险：像任意 AI 应用，说不清「宿主 / 多 Agent」。</p>
+    </div>
+
+    <div class="card">
+      <div class="head"><h2>③ 窗内星</h2><span class="tag">宿主语义最直白</span></div>
+      <div class="stage" id="c4-big"></div>
+      <div class="sizes" id="c4-s"></div>
+      <p class="note"><b>圆角窗口框里放一颗星</b>：窗口是宿主，星是 Agent。风险：16px 框线偏细，容易糊成小圆角方点。</p>
+    </div>
+
+    <div class="card">
+      <div class="head"><h2>④ 双星</h2><span class="tag">极简</span></div>
+      <div class="stage" id="c5-big"></div>
+      <div class="sizes" id="c5-s"></div>
+      <p class="note"><b>一大一小两颗星</b>：主从关系、干净、有呼吸。风险：小星 16px 退化成墨点，「hub / 多 Agent」表达偏弱。</p>
+    </div>
+
+    <div class="card">
+      <div class="head"><h2>⑤ 三星群</h2><span class="tag">Hub 语义最强</span></div>
+      <div class="stage" id="c2-big"></div>
+      <div class="sizes" id="c2-s"></div>
+      <p class="note"><b>大星带两颗小星</b>：最直白地说「多个 Agent 聚在一处」。风险：16px 两颗小星会碎成噪点，小尺寸需减星为 2 颗。</p>
+    </div>
+  </div>
+
+  <p class="foot">以上为矢量草图（SVG 现场渲染），确认方向后再拆 16 / 32 / 48 / 256 四个独立命名的正式小样并做 16px 像素校正。</p>
+</div>
+<script>
+  const ink = '#18181B';
+  function spark(cx, cy, r) {
+    return `M ${cx} ${cy-r} Q ${cx} ${cy} ${cx+r} ${cy} Q ${cx} ${cy} ${cx} ${cy+r} Q ${cx} ${cy} ${cx-r} ${cy} Q ${cx} ${cy} ${cx} ${cy-r} Z`;
+  }
+  const wrap = (inner, size) => `<svg width="${size}" height="${size}" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" role="img">${inner}</svg>`;
+
+  const concepts = {
+    c1: size => wrap(`<defs><mask id="m1u${size}" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><rect width="256" height="256" fill="#fff"/><path d="${spark(128,128,66)}" fill="#000"/></mask></defs><rect x="26" y="26" width="204" height="204" rx="58" fill="${ink}" mask="url(#m1u${size})"/>`, size),
+    c2: size => wrap(`<path d="${spark(98,142,74)}" fill="${ink}"/><path d="${spark(192,76,34)}" fill="${ink}"/><path d="${spark(196,184,24)}" fill="${ink}"/>`, size),
+    c3: size => wrap(`<rect x="44" y="34" width="40" height="188" rx="20" fill="${ink}"/><rect x="172" y="34" width="40" height="188" rx="20" fill="${ink}"/><path d="M 128 66 Q 128 128 86 128 Q 128 128 128 190 Q 128 128 170 128 Q 128 128 128 66 Z" fill="${ink}"/>`, size),
+    c4: size => wrap(`<rect x="30" y="30" width="196" height="196" rx="44" fill="none" stroke="${ink}" stroke-width="14"/><path d="${spark(128,128,62)}" fill="${ink}"/>`, size),
+    c5: size => wrap(`<path d="${spark(112,132,80)}" fill="${ink}"/><path d="${spark(202,60,30)}" fill="${ink}"/>`, size)
+  };
+  for (const [id, fn] of Object.entries(concepts)) {
+    document.getElementById(id + '-big').innerHTML = fn(176);
+    document.getElementById(id + '-s').innerHTML = [48, 32, 16].map(s => `<figure>${fn(s)}<span>${s}</span></figure>`).join('');
+  }
+</script>
+</body>
+</html>

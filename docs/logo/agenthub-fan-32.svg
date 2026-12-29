@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="t d">
+  <title id="t">AgentHub Fan Spark Mark（32）</title>
+  <desc id="d">三颗圆头四角星芒扇形叠排独立标：实墨前星 + 中灰 + 浅灰。</desc>
+  <g transform="translate(16.000 16.000) scale(0.12500) translate(-128 -128)">
+    <g transform="translate(158 114) rotate(24) scale(0.7) translate(-128 -128)">
+      <path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#18181B" fill-opacity="0.34"/>
+    </g>
+    <g transform="translate(128 128) rotate(12) scale(0.7) translate(-128 -128)">
+      <path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#18181B" fill-opacity="0.7"/>
+    </g>
+    <g transform="translate(98 142) rotate(0) scale(0.7) translate(-128 -128)">
+      <path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#18181B" fill-opacity="1.0"/>
+    </g>
+  </g>
+</svg>

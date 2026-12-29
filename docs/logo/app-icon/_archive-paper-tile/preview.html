@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentHub · 应用图标（光学增强 v3）</title>
+<style>
+  :root { --ink:#18181b; --muted:#71717a; --line:#e6e4df; --paper:#f6f5f2; --card:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:14px/1.65 "Segoe UI","Microsoft YaHei",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:980px; margin:0 auto; padding:40px 28px 64px; }
+  header { display:flex; align-items:baseline; justify-content:space-between; gap:16px; border-bottom:1px solid var(--line); padding-bottom:18px; }
+  h1 { font-size:22px; font-weight:600; margin:0; letter-spacing:.2px; }
+  header p { margin:0; color:var(--muted); font-size:13px; }
+  .pill { font-size:12px; color:#9a5b13; background:#fdf1e3; border-radius:999px; padding:3px 10px; white-space:nowrap; }
+  section { margin-top:38px; }
+  h2 { font-size:12px; font-weight:600; margin:0 0 14px; color:var(--muted); letter-spacing:.12em; }
+  .hero { display:grid; grid-template-columns:300px 1fr; gap:32px; align-items:center; }
+  .hero .tile { background:#fff; border:1px solid var(--line); border-radius:18px; display:flex; align-items:center; justify-content:center; padding:22px; }
+  .hero .tile2 { background:#f3f3f3; border-radius:12px; display:flex; align-items:center; justify-content:center; padding:14px; margin-top:10px; gap:14px; }
+  .hero h3 { margin:0 0 8px; font-size:17px; font-weight:600; }
+  .hero p { margin:0 0 14px; color:#52525b; }
+  .facts { list-style:none; padding:0; margin:0; display:grid; gap:6px; font-size:13px; color:#52525b; }
+  .facts b { color:var(--ink); font-weight:600; }
+  .sizes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .size { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px; display:flex; flex-direction:column; gap:10px; }
+  .size .stage { height:150px; border-radius:10px; background:#f3f3f3; border:1px solid #e7e7e7; display:flex; align-items:center; justify-content:center; gap:14px; }
+  .size .cap { display:flex; justify-content:space-between; align-items:baseline; font-size:12px; color:var(--muted); }
+  .size .cap b { font-size:13px; color:var(--ink); font-weight:600; }
+  .zoom { border:1px dashed #cfcfcf; border-radius:8px; padding:5px; background:#f3f3f3; }
+  .zoom img, .stage img.act { image-rendering:pixelated; display:block; }
+  .bars { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .bar { border:1px solid var(--line); border-radius:12px; overflow:hidden; background:#fff; }
+  .bar .titlebar { height:38px; display:flex; align-items:center; gap:9px; padding:0 12px; font-size:13px; color:#18181b; background:#f3f3f3; }
+  .bar .body { height:64px; display:flex; align-items:center; padding:0 14px; font-size:12px; color:var(--muted); border-top:1px solid var(--line); }
+  .bar.darkbar { background:#1f1f23; border-color:#2e2e33; }
+  .bar.darkbar .titlebar { color:#f4f4f5; background:#202124; }
+  .bar.darkbar .body { border-top-color:#2e2e33; color:#a1a1aa; background:#18181b; }
+  .task { margin-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .strip { border-radius:12px; padding:10px 12px; display:flex; align-items:center; gap:12px; border:1px solid #e0e0e0; background:#f3f3f3; }
+  .strip.dark { background:#1c1c20; border-color:#2c2c31; }
+  .strip .btn { display:flex; align-items:center; gap:8px; height:40px; padding:0 12px; border-radius:8px; background:#fff; font-size:12px; color:#18181b; border:1px solid var(--line); }
+  .strip.dark .btn { background:#2a2a30; color:#f4f4f5; border-color:#3a3a42; }
+  .strip .btn .run { width:3px; height:18px; border-radius:2px; background:#1677ff; }
+  .alts { display:flex; gap:18px; flex-wrap:wrap; }
+  .alt { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 16px 10px; text-align:center; min-width:132px; }
+  .alt.on { border-color:#1677ff; box-shadow:0 0 0 1px #1677ff inset; }
+  .alt .cap { margin-top:8px; font-size:12px; color:#52525b; }
+  .alt .cap b { display:block; font-size:13px; color:var(--ink); font-weight:600; }
+  .files { font:12px/1.9 "Cascadia Mono",Consolas,monospace; color:#52525b; background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .files span { color:var(--ink); }
+  @media (max-width:760px) {
+    .hero { grid-template-columns:1fr; }
+    .sizes { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .bars, .task { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>AgentHub · 应用图标（光学增强 v3）</h1>
+      <p>深纸底 <code>#EADFCB</code> + 重描边 <code>#C0AE92</code>（8px@256）+ 图形 k=1.13 · 9 档 SVG + 128 封顶 ico</p>
+    </div>
+    <span class="pill">app icon v3</span>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="tile"><img src="agenthub-app-256.svg" width="256" height="256" alt="AgentHub 应用图标 256px"></div>
+      <div class="tile2">
+        <img src="agenthub-app-24.svg" width="24" height="24" alt="24px 任务栏尺寸">
+        <img src="agenthub-app-32.svg" width="30" height="30" alt="30px 125% 任务栏尺寸">
+        <img src="agenthub-app-48.svg" width="48" height="48" alt="48px">
+      </div>
+    </div>
+    <div>
+      <h3>第二轮：让整枚方砖在任务栏上“立”起来</h3>
+      <p>上一版（k=1.12）在 125% 缩放的 30px 任务栏上仍显小：方砖底色 #F6F2E9 与任务栏 #F3F3F3 亮度只差约 2%，轮廓基本消失，眼睛只看到约 12px 宽的黑色前卡。这一轮把纸底压深到 <code>#EADFCB</code>、描边加重到 <code>8px/256</code>，并把图形再放大到 k=1.13——方砖现在能像 WorkBuddy 绿块、TeleAgent 白砖那样完整占满 24 / 30px 槽位。</p>
+      <ul class="facts">
+        <li><b>方砖</b>　<code>#EADFCB</code> 深纸底（与 #F3F3F3 亮度差约 7%）+ <code>#C0AE92</code> 8px 描边（30px 下约 0.94px 可见边）</li>
+        <li><b>图形</b>　k=1.13：256 下前卡 104×165px、白星直径 54px；占方砖约 77%</li>
+        <li><b>小尺寸</b>　16 / 20 / 24 / 32 / 40 独立描边与灰阶；含 24 与 30–32 任务栏档</li>
+        <li><b>结构不变</b>　三张墨阶叠牌（实墨 / 62% / 26%）+ 前卡白星，无角标</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>实际尺寸与像素放大（任务栏底色 #F3F3F3）</h2>
+    <div class="sizes">
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-16.svg" width="16" height="16" alt="16px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-16.svg" width="128" height="128" alt="16px 放大 8 倍"></div>
+        </div>
+        <div class="cap"><b>16 × 16</b><span>×8 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-20.svg" width="20" height="20" alt="20px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-20.svg" width="120" height="120" alt="20px 放大 6 倍"></div>
+        </div>
+        <div class="cap"><b>20 × 20</b><span>×6 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-24.svg" width="24" height="24" alt="24px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-24.svg" width="120" height="120" alt="24px 放大 5 倍"></div>
+        </div>
+        <div class="cap"><b>24 × 24</b><span>×5 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-32.svg" width="32" height="32" alt="32px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-32.svg" width="128" height="128" alt="32px 放大 4 倍"></div>
+        </div>
+        <div class="cap"><b>32 × 32</b><span>×4 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-40.svg" width="40" height="40" alt="40px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-40.svg" width="120" height="120" alt="40px 放大 3 倍"></div>
+        </div>
+        <div class="cap"><b>40 × 40</b><span>×3 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-48.svg" width="48" height="48" alt="48px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-48.svg" width="96" height="96" alt="48px 放大 2 倍"></div>
+        </div>
+        <div class="cap"><b>48 × 48</b><span>×2 放大</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>标题栏 / 任务栏实景模拟</h2>
+    <div class="bars">
+      <div class="bar">
+        <div class="titlebar"><img src="agenthub-app-16.svg" width="16" height="16" alt=""><span>AgentHub — 多 Agent 工作台</span></div>
+        <div class="body">亮色主题 · 标题栏 16px（#F3F3F3 底）</div>
+      </div>
+      <div class="bar darkbar">
+        <div class="titlebar"><img src="agenthub-app-16.svg" width="16" height="16" alt=""><span>AgentHub — 多 Agent 工作台</span></div>
+        <div class="body">暗色主题 · 标题栏 16px</div>
+      </div>
+    </div>
+    <div class="task">
+      <div class="strip">
+        <div class="btn"><span class="run"></span><img src="agenthub-app-24.svg" width="24" height="24" alt=""><span>AgentHub（24）</span></div>
+        <div class="btn" style="opacity:.85"><img src="agenthub-app-32.svg" width="30" height="30" alt=""><span>125% 缩放（30）</span></div>
+      </div>
+      <div class="strip dark">
+        <div class="btn"><span class="run"></span><img src="agenthub-app-24.svg" width="24" height="24" alt=""><span>AgentHub（24）</span></div>
+        <div class="btn" style="opacity:.85"><img src="agenthub-app-32.svg" width="30" height="30" alt=""><span>125% 缩放（30）</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>配色候选（当前采用：深纸底）</h2>
+    <div class="alts">
+      <div class="alt on">
+        <div id="alt-paper"></div>
+        <div class="cap"><b>深纸底 · 当前</b>#EADFCB + #C0AE92 描边，方砖在浅任务栏可见</div>
+      </div>
+      <div class="alt">
+        <div id="alt-charcoal"></div>
+        <div class="cap"><b>墨黑</b>黑砖 + 暖白牌；任务栏存在感最强，暗底略融</div>
+      </div>
+      <div class="alt">
+        <div id="alt-blue"></div>
+        <div class="cap"><b>品牌蓝</b>蓝砖 + 白牌；最彩色 App，但打破单色墨阶</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>文件清单</h2>
+    <div class="files">
+      <div><span>agenthub-app-16.svg</span>　16×16　k=.071　描边 .5　灰阶 42 / 74%</div>
+      <div><span>agenthub-app-20.svg</span>　20×20　k=.088　描边 .625　灰阶 40 / 72%</div>
+      <div><span>agenthub-app-24.svg</span>　24×24　k=.106　描边 .75　灰阶 38 / 70%</div>
+      <div><span>agenthub-app-32.svg</span>　32×32　k=.141　描边 1.0　灰阶 36 / 68%</div>
+      <div><span>agenthub-app-40.svg</span>　40×40　k=.177　描边 1.25　灰阶 30 / 66%</div>
+      <div><span>agenthub-app-48.svg</span>　48×48　k=.212　描边 1.5</div>
+      <div><span>agenthub-app-64.svg</span>　64×64　k=.283　描边 2</div>
+      <div><span>agenthub-app-128.svg</span>　128×128　k=.565　描边 4</div>
+      <div><span>agenthub-app-256.svg</span>　256×256　k=1.13　描边 8　主稿</div>
+      <div><span>agenthub-app.ico</span>　8 档 ico（16/20/24/32/40/48/64/128，最大 128，14790 bytes）</div>
+      <div><span>agenthub-app-128.ico</span>　单帧 128×128（5142 bytes）</div>
+    </div>
+  </section>
+</div>
+<script>
+  const INK = '#18181B', WHITE = '#FFFFFF';
+  const spark = r => `<path d="M 0 ${-r} Q 0 0 ${r} 0 Q 0 0 0 ${r} Q 0 0 ${-r} 0 Q 0 0 0 ${-r} Z"/>`;
+  const palettes = {
+    paper: { tile:'#EADFCB', border:'#C0AE92', back:'#B3AB9D', mid:'#68645E', front:INK, star:WHITE },
+    charcoal: { tile:'#1E1E22', border:'#35353C', back:'#414146', mid:'#8D8D8F', front:'#F6F4EE', star:INK },
+    blue: { tile:'#1677FF', border:'#0E63DB', back:'#74ABFF', mid:'#B3D0FF', front:WHITE, star:'#1677FF' }
+  };
+  function icon(p, size) {
+    return `<svg width="${size}" height="${size}" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+      <rect x="6" y="6" width="244" height="244" rx="54" fill="${p.tile}"/>
+      <rect x="10" y="10" width="236" height="236" rx="50" fill="none" stroke="${p.border}" stroke-width="8"/>
+      <g transform="translate(128 128) scale(1.13) translate(-127.85 -127.7)">
+        <g transform="translate(91 194)">
+          <g transform="rotate(34)"><rect x="-46" y="-146" width="92" height="146" rx="24" fill="${p.back}"/></g>
+          <g transform="rotate(17)"><rect x="-46" y="-146" width="92" height="146" rx="24" fill="${p.mid}"/></g>
+          <g><rect x="-46" y="-146" width="92" height="146" rx="24" fill="${p.front}"/>
+            <g transform="translate(0 -73)" fill="${p.star}">${spark(24)}</g></g>
+        </g>
+      </g>
+    </svg>`;
+  }
+  for (const k of ['paper','charcoal','blue']) document.getElementById('alt-' + k).innerHTML = icon(palettes[k], 92);
+</script>
+</body>
+</html>

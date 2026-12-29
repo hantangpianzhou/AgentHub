@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+  <title id="t">AgentHub App Icon（64）</title>
+  <desc id="d">透明底应用图标：三张墨阶叠牌，实墨前卡中央白色星芒。</desc>
+  <g transform="translate(32.0 32.0) scale(0.325) translate(-127.85 -127.7)">
+    <g transform="translate(91 194)">
+      <g transform="rotate(34)">
+        <rect x="-46" y="-146" width="92" height="146" rx="24" fill="#18181B" fill-opacity="0.26"/>
+      </g>
+      <g transform="rotate(17)">
+        <rect x="-46" y="-146" width="92" height="146" rx="24" fill="#18181B" fill-opacity="0.62"/>
+      </g>
+      <g>
+        <rect x="-46" y="-146" width="92" height="146" rx="24" fill="#18181B"/>
+        <g transform="translate(0 -73)" fill="#FFFFFF">
+          <path d="M 0 -24 Q 0 0 24 0 Q 0 0 0 24 Q 0 0 -24 0 Q 0 0 0 -24 Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

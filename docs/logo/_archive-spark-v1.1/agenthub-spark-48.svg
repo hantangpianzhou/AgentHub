@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="t d">
+  <title id="t">AgentHub Spark Mark（48）</title>
+  <desc id="d">单颗墨色四角星芒独立标。</desc>
+  <g transform="translate(24.000 24.000) scale(0.18750) translate(-128 -128)">
+    <path d="M 128 12 Q 128 128 244 128 Q 128 128 128 244 Q 128 128 12 128 Q 128 128 128 12 Z" fill="#18181B"/>
+    <path d="M 128 92 Q 128 128 164 128 Q 128 128 128 164 Q 128 128 92 128 Q 128 128 128 92 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

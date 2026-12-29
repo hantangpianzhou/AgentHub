@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentHub Logo 小样 · 方向 A 扇牌 Tab Deck</title>
+<style>
+  :root {
+    --ink: #18181b;
+    --muted: #71717a;
+    --line: #e6e4df;
+    --paper: #f6f5f2;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 14px/1.65 "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 40px 28px 64px; }
+  header {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 18px;
+  }
+  h1 { font-size: 22px; font-weight: 600; margin: 0; letter-spacing: .2px; }
+  header p { margin: 0; color: var(--muted); font-size: 13px; }
+  .pill {
+    font-size: 12px; color: var(--muted); border: 1px solid var(--line);
+    border-radius: 999px; padding: 3px 10px; background: #fff; white-space: nowrap;
+  }
+  section { margin-top: 38px; }
+  h2 {
+    font-size: 12px; font-weight: 600; margin: 0 0 14px;
+    color: var(--muted); letter-spacing: .12em;
+  }
+  .hero { display: grid; grid-template-columns: 340px 1fr; gap: 32px; align-items: center; }
+  .hero .tile {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    display: flex; align-items: center; justify-content: center; padding: 40px;
+  }
+  .hero h3 { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
+  .hero p { margin: 0 0 14px; color: #52525b; }
+  .facts { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; font-size: 13px; color: #52525b; }
+  .facts b { color: var(--ink); font-weight: 600; }
+  .sizes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .size {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 12px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .size .stage {
+    height: 138px; border-radius: 10px; background: #fafaf9; border: 1px solid #efede9;
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+  }
+  .size .cap { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; color: var(--muted); }
+  .size .cap b { font-size: 13px; color: var(--ink); font-weight: 600; }
+  .zoom { border: 1px dashed #d9d6d0; border-radius: 8px; padding: 5px; background: #fff; }
+  .zoom img { display: block; image-rendering: pixelated; }
+  .dark {
+    background: #18181b; border-radius: 18px; padding: 24px 30px;
+    display: flex; align-items: flex-end; gap: 34px;
+  }
+  .dark .item { display: flex; flex-direction: column; gap: 8px; align-items: center; font-size: 12px; color: #a1a1aa; }
+  .dark img { filter: invert(1) brightness(1.08); display: block; }
+  .bars { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .bar { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
+  .bar .titlebar { height: 36px; display: flex; align-items: center; gap: 9px; padding: 0 12px; font-size: 13px; color: #18181b; }
+  .bar .body {
+    height: 68px; display: flex; align-items: center; padding: 0 14px;
+    font-size: 12px; color: var(--muted); border-top: 1px solid var(--line);
+  }
+  .bar.darkbar { background: #1f1f23; border-color: #2e2e33; }
+  .bar.darkbar .titlebar { color: #f4f4f5; }
+  .bar.darkbar .titlebar img { filter: invert(1) brightness(1.08); }
+  .bar.darkbar .body { border-top-color: #2e2e33; color: #a1a1aa; background: #18181b; }
+  .files {
+    font: 12px/1.9 "Cascadia Mono", Consolas, monospace; color: #52525b;
+    background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+  }
+  .files span { color: var(--ink); }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; }
+    .sizes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .bars { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>AgentHub · 方向 A「扇牌 Tab Deck」</h1>
+      <p>16 / 32 / 48 / 256 SVG 小样 · 透明底 · 单色可着色</p>
+    </div>
+    <span class="pill">v0.1 小样</span>
+  </header>
+
+  <section class="hero">
+    <div class="tile"><img src="agenthub-a-256.svg" width="256" height="256" alt="AgentHub 256px 标志"></div>
+    <div>
+      <h3>三张扇开的标签牌，当前一张一目了然</h3>
+      <p>三张圆角标签牌从底部枢轴向右扇开 0° / 17° / 34°，最前一张实色，后两张以 50% / 26% 明度递减退后——把侧边栏的「多 Agent 标签叠放」直接画成手里握着的一摞牌。</p>
+      <ul class="facts">
+        <li><b>图形构成</b>　实色前牌 + 两张 17° / 34° 旋转的浅色牌（半透明叠层，不描边）</li>
+        <li><b>颜色策略</b>　墨黑单色（<code>#18181B</code>），可继承强调色，不绑死某个 Agent 的 accent</li>
+        <li><b>小尺寸策略</b>　16 / 32 / 48 独立校正坐标、圆角与明度比例，不是等比缩放</li>
+        <li><b>迭代记录</b>　描边版会被读成「杯把 / 翅膀」，镂空小圆点像镜头孔，均弃用，改为实色明度分层</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>实际尺寸与像素放大</h2>
+    <div class="sizes">
+      <div class="size">
+        <div class="stage">
+          <img src="agenthub-a-48.svg" width="48" height="48" alt="48px 实际尺寸">
+          <div class="zoom"><img src="agenthub-a-48.svg" width="96" height="96" alt="48px 放大 2 倍"></div>
+        </div>
+        <div class="cap"><b>48 × 48</b><span>×2 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img src="agenthub-a-32.svg" width="32" height="32" alt="32px 实际尺寸">
+          <div class="zoom"><img src="agenthub-a-32.svg" width="128" height="128" alt="32px 放大 4 倍"></div>
+        </div>
+        <div class="cap"><b>32 × 32</b><span>×4 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img src="agenthub-a-16.svg" width="16" height="16" alt="16px 实际尺寸">
+          <div class="zoom"><img src="agenthub-a-16.svg" width="128" height="128" alt="16px 放大 8 倍"></div>
+        </div>
+        <div class="cap"><b>16 × 16</b><span>×8 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img src="agenthub-a-256.svg" width="128" height="128" alt="256px 缩略展示">
+        </div>
+        <div class="cap"><b>256 × 256</b><span>源图按 50% 展示</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>深色底表现</h2>
+    <div class="dark">
+      <div class="item"><img src="agenthub-a-256.svg" width="128" height="128" alt="深色底 256 源图"><span>256 源图（128 展示）</span></div>
+      <div class="item"><img src="agenthub-a-48.svg" width="48" height="48" alt="深色底 48px"><span>48</span></div>
+      <div class="item"><img src="agenthub-a-32.svg" width="32" height="32" alt="深色底 32px"><span>32</span></div>
+      <div class="item"><img src="agenthub-a-16.svg" width="16" height="16" alt="深色底 16px"><span>16</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>标题栏 16px 实景模拟</h2>
+    <div class="bars">
+      <div class="bar">
+        <div class="titlebar"><img src="agenthub-a-16.svg" width="16" height="16" alt=""><span>AgentHub — 多 Agent 工作台</span></div>
+        <div class="body">亮色主题 · SystemColors.Control</div>
+      </div>
+      <div class="bar darkbar">
+        <div class="titlebar"><img src="agenthub-a-16.svg" width="16" height="16" alt=""><span>AgentHub — 多 Agent 工作台</span></div>
+        <div class="body">暗色主题 · #18181B</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>文件清单</h2>
+    <div class="files">
+      <div><span>agenthub-a-16.svg</span>　16×16　viewBox 0 0 16 16　明度 60% / 34%</div>
+      <div><span>agenthub-a-32.svg</span>　32×32　viewBox 0 0 32 32　明度 55% / 30%</div>
+      <div><span>agenthub-a-48.svg</span>　48×48　viewBox 0 0 48 48　明度 52% / 28%</div>
+      <div><span>agenthub-a-256.svg</span>　256×256　viewBox 0 0 256 256　主稿，明度 50% / 26%</div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

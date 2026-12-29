@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="t d">
+  <title id="t">AgentHub Card Mark（32）</title>
+  <desc id="d">三张圆角方形卡牌扇形叠排（黑 / 62% 灰 / 26% 浅灰），前卡中央白色圆头星芒独立标。</desc>
+  <g transform="translate(16.000 16.000) scale(0.12500) translate(-128 -128)">
+    <g transform="translate(128 128) scale(1.11) translate(-116.16 -153.94)">
+      <g transform="translate(84 222) rotate(32)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B" fill-opacity="0.34"/></g>
+      <g transform="translate(84 222) rotate(16)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B" fill-opacity="0.70"/></g>
+      <g transform="translate(84 222)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B"/></g>
+      <g transform="translate(84 140) scale(0.30) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g>
+    </g>
+  </g>
+</svg>

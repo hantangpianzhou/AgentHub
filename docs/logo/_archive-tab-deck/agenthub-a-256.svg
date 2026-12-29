@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="t d" style="color:#18181B">
+  <title id="t">AgentHub — 扇牌 Tab Deck</title>
+  <desc id="d">三张圆角标签牌向右扇开，最前一张实色，后两张依次更浅。</desc>
+  <g transform="translate(91 191)">
+    <rect x="-46" y="-146" width="92" height="146" rx="24" transform="rotate(34)" fill="currentColor" fill-opacity="0.26"/>
+    <rect x="-46" y="-146" width="92" height="146" rx="24" transform="rotate(17)" fill="currentColor" fill-opacity="0.5"/>
+  </g>
+  <rect x="45" y="45" width="92" height="146" rx="24" fill="currentColor"/>
+</svg>

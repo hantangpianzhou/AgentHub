@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="t">
+  <title id="t">AgentHub App Icon（48）</title>
+  <desc id="d">深纸色圆角方砖 + 三张墨阶叠牌，前排中央白色星芒；光学增强版（k=0.212）。</desc>
+  <rect x="1.125" y="1.125" width="45.75" height="45.75" rx="10.125" fill="#EADFCB"/>
+  <rect x="1.875" y="1.875" width="44.25" height="44.25" rx="9.375" fill="none" stroke="#C0AE92" stroke-width="1.5"/>
+  <g transform="translate(24.0 24.0) scale(0.212) translate(-127.85 -127.7)">
+    <g transform="translate(91 194)">
+      <g transform="rotate(34)">
+        <rect x="-46" y="-146" width="92" height="146" rx="24" fill="#18181B" fill-opacity="0.26"/>
+      </g>
+      <g transform="rotate(17)">
+        <rect x="-46" y="-146" width="92" height="146" rx="24" fill="#18181B" fill-opacity="0.62"/>
+      </g>
+      <g>
+        <rect x="-46" y="-146" width="92" height="146" rx="24" fill="#18181B"/>
+        <g transform="translate(0 -73)" fill="#FFFFFF">
+          <path d="M 0 -24 Q 0 0 24 0 Q 0 0 0 24 Q 0 0 -24 0 Q 0 0 0 -24 Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

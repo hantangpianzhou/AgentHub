@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentHub · 应用图标（透明底版）</title>
+<style>
+  :root { --ink:#18181b; --muted:#71717a; --line:#e6e4df; --paper:#f6f5f2; --card:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:14px/1.65 "Segoe UI","Microsoft YaHei",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:980px; margin:0 auto; padding:40px 28px 64px; }
+  header { display:flex; align-items:baseline; justify-content:space-between; gap:16px; border-bottom:1px solid var(--line); padding-bottom:18px; }
+  h1 { font-size:22px; font-weight:600; margin:0; letter-spacing:.2px; }
+  header p { margin:0; color:var(--muted); font-size:13px; }
+  .pill { font-size:12px; color:#1d4ed8; background:#e8f0ff; border-radius:999px; padding:3px 10px; white-space:nowrap; }
+  section { margin-top:38px; }
+  h2 { font-size:12px; font-weight:600; margin:0 0 14px; color:var(--muted); letter-spacing:.12em; }
+  .hero { display:grid; grid-template-columns:300px 1fr; gap:32px; align-items:center; }
+  .hero .tile { background:#fff; border:1px solid var(--line); border-radius:18px; display:flex; align-items:center; justify-content:center; padding:22px; }
+  .hero .demo { display:flex; gap:12px; margin-top:10px; }
+  .hero .demo .l { flex:1; background:#f3f3f3; border-radius:12px; padding:12px; display:flex; align-items:flex-end; justify-content:center; gap:10px; }
+  .hero .demo .d { flex:1; background:#202124; border-radius:12px; padding:12px; display:flex; align-items:flex-end; justify-content:center; gap:10px; }
+  .hero .demo span { font-size:10px; color:#8a8a93; display:block; text-align:center; margin-top:4px; }
+  .hero h3 { margin:0 0 8px; font-size:17px; font-weight:600; }
+  .hero p { margin:0 0 14px; color:#52525b; }
+  .facts { list-style:none; padding:0; margin:0; display:grid; gap:6px; font-size:13px; color:#52525b; }
+  .facts b { color:var(--ink); font-weight:600; }
+  .sizes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .size { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px; display:flex; flex-direction:column; gap:10px; }
+  .size .stage { height:150px; border-radius:10px; background:#f3f3f3; border:1px solid #e7e7e7; display:flex; align-items:center; justify-content:center; gap:14px; }
+  .size .cap { display:flex; justify-content:space-between; align-items:baseline; font-size:12px; color:var(--muted); }
+  .size .cap b { font-size:13px; color:var(--ink); font-weight:600; }
+  .zoom { border:1px dashed #cfcfcf; border-radius:8px; padding:5px; background:#f3f3f3; }
+  .zoom img, .stage img.act { image-rendering:pixelated; display:block; }
+  .bars { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .bar { border:1px solid var(--line); border-radius:12px; overflow:hidden; background:#fff; }
+  .bar .titlebar { height:38px; display:flex; align-items:center; gap:9px; padding:0 12px; font-size:13px; color:#18181b; background:#f3f3f3; }
+  .bar .body { height:64px; display:flex; align-items:center; padding:0 14px; font-size:12px; color:var(--muted); border-top:1px solid var(--line); }
+  .bar.darkbar { background:#1f1f23; border-color:#2e2e33; }
+  .bar.darkbar .titlebar { color:#f4f4f5; background:#202124; }
+  .bar.darkbar .body { border-top-color:#2e2e33; color:#a1a1aa; background:#18181b; }
+  .task { margin-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .strip { border-radius:12px; padding:10px 12px; display:flex; align-items:center; gap:12px; border:1px solid #e0e0e0; background:#f3f3f3; }
+  .strip.dark { background:#1c1c20; border-color:#2c2c31; }
+  .strip .btn { display:flex; align-items:center; gap:8px; height:40px; padding:0 12px; border-radius:8px; background:#fff; font-size:12px; color:#18181b; border:1px solid var(--line); }
+  .strip.dark .btn { background:#2a2a30; color:#f4f4f5; border-color:#3a3a42; }
+  .strip .btn .run { width:3px; height:18px; border-radius:2px; background:#1677ff; }
+  .files { font:12px/1.9 "Cascadia Mono",Consolas,monospace; color:#52525b; background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .files span { color:var(--ink); }
+  .note { background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 18px; display:flex; align-items:center; gap:16px; font-size:12px; color:#52525b; }
+  .note img { width:64px; height:64px; flex:none; }
+  @media (max-width:760px) {
+    .hero { grid-template-columns:1fr; }
+    .sizes { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .bars, .task { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>AgentHub · 应用图标（透明底版）</h1>
+      <p>去掉暖橙纸底与描边，背景透明；图形放大到 ~90% 画布（k=1.30@256）· 9 档 SVG + 128 封顶 ico</p>
+    </div>
+    <span class="pill">app icon v4 · 透明</span>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="tile"><img src="agenthub-app-256.svg" width="256" height="256" alt="AgentHub 应用图标 256px（透明底）"></div>
+      <div class="demo">
+        <div class="l">
+          <div><img src="agenthub-app-24.svg" width="24" height="24" alt=""><span>#F3F3F3</span></div>
+          <div><img src="agenthub-app-32.svg" width="30" height="30" alt=""><span>30px</span></div>
+          <div><img src="agenthub-app-48.svg" width="48" height="48" alt=""><span>48px</span></div>
+        </div>
+        <div class="d">
+          <div><img src="agenthub-app-24.svg" width="24" height="24" alt=""><span>#202124</span></div>
+          <div><img src="agenthub-app-32.svg" width="30" height="30" alt=""><span>30px</span></div>
+          <div><img src="agenthub-app-48.svg" width="48" height="48" alt=""><span>48px</span></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h3>橙色底全部拿掉，改透明；作为补偿把图形做大</h3>
+      <p>暖纸底 <code>#EADFCB</code> 和描边 <code>#C0AE92</code> 已完全移除，没有任何背景色块。原来方砖占住槽位、图形只有 ~77%；现在没有方砖，图形直接放大到 ~90% 画布（256 下 216×239px，上下只留 8px），在 24 / 30px 任务栏上反而比纸底版更大。</p>
+      <ul class="facts">
+        <li><b>改动</b>　透明底（无底板、无描边）；k <code>1.13 → 1.30</code>@256；图形 190×206 → 216×239px</li>
+        <li><b>小尺寸</b>　后两层灰卡加重：16 用 44 / 78%，20 用 42 / 76%，24 用 40 / 74%，32 用 34 / 70%，40 用 30 / 66%，48 用 28 / 64%</li>
+        <li><b>产物</b>　9 档 SVG（16–256）+ 主 ico 8 帧（16–128，10575 B）+ 单帧 128 ico（3661 B）</li>
+        <li><b>暗底注意</b>　透明墨色标在深色任务栏上对比会弱一些（白星仍亮、轮廓靠灰卡）；需要时可另出白色阶反相版</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>实际尺寸与像素放大（#F3F3F3 浅底）</h2>
+    <div class="sizes">
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-16.svg" width="16" height="16" alt="16px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-16.svg" width="128" height="128" alt="16px 放大 8 倍"></div>
+        </div>
+        <div class="cap"><b>16 × 16</b><span>×8 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-20.svg" width="20" height="20" alt="20px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-20.svg" width="120" height="120" alt="20px 放大 6 倍"></div>
+        </div>
+        <div class="cap"><b>20 × 20</b><span>×6 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-24.svg" width="24" height="24" alt="24px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-24.svg" width="120" height="120" alt="24px 放大 5 倍"></div>
+        </div>
+        <div class="cap"><b>24 × 24</b><span>×5 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-32.svg" width="32" height="32" alt="32px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-32.svg" width="128" height="128" alt="32px 放大 4 倍"></div>
+        </div>
+        <div class="cap"><b>32 × 32</b><span>×4 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-40.svg" width="40" height="40" alt="40px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-40.svg" width="120" height="120" alt="40px 放大 3 倍"></div>
+        </div>
+        <div class="cap"><b>40 × 40</b><span>×3 放大</span></div>
+      </div>
+      <div class="size">
+        <div class="stage">
+          <img class="act" src="agenthub-app-48.svg" width="48" height="48" alt="48px 实际尺寸">
+          <div class="zoom"><img src="agenthub-app-48.svg" width="96" height="96" alt="48px 放大 2 倍"></div>
+        </div>
+        <div class="cap"><b>48 × 48</b><span>×2 放大</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>标题栏 / 任务栏实景模拟</h2>
+    <div class="bars">
+      <div class="bar">
+        <div class="titlebar"><img src="agenthub-app-16.svg" width="16" height="16" alt=""><span>AgentHub — 多 Agent 工作台</span></div>
+        <div class="body">亮色主题 · 标题栏 16px（#F3F3F3 底）</div>
+      </div>
+      <div class="bar darkbar">
+        <div class="titlebar"><img src="agenthub-app-16.svg" width="16" height="16" alt=""><span>AgentHub — 多 Agent 工作台</span></div>
+        <div class="body">暗色主题 · 标题栏 16px（白星仍清晰，轮廓偏弱）</div>
+      </div>
+    </div>
+    <div class="task">
+      <div class="strip">
+        <div class="btn"><span class="run"></span><img src="agenthub-app-24.svg" width="24" height="24" alt=""><span>AgentHub（24）</span></div>
+        <div class="btn" style="opacity:.85"><img src="agenthub-app-32.svg" width="30" height="30" alt=""><span>125% 缩放（30）</span></div>
+      </div>
+      <div class="strip dark">
+        <div class="btn"><span class="run"></span><img src="agenthub-app-24.svg" width="24" height="24" alt=""><span>AgentHub（24）</span></div>
+        <div class="btn" style="opacity:.85"><img src="agenthub-app-32.svg" width="30" height="30" alt=""><span>125% 缩放（30）</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>已移除的纸底版（归档对照）</h2>
+    <div class="note">
+      <img src="_archive-paper-tile/agenthub-app-256.svg" alt="旧版纸底图标">
+      <div>上一版 v3（暖纸底 <code>#EADFCB</code> + <code>#C0AE92</code> 描边）已整体归档到 <code>_archive-paper-tile/</code>，可随时切回。当前主用透明版。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>文件清单</h2>
+    <div class="files">
+      <div><span>agenthub-app-16.svg</span>　16×16　k=.078　灰阶 44 / 78%</div>
+      <div><span>agenthub-app-20.svg</span>　20×20　k=.099　灰阶 42 / 76%</div>
+      <div><span>agenthub-app-24.svg</span>　24×24　k=.120　灰阶 40 / 74%</div>
+      <div><span>agenthub-app-32.svg</span>　32×32　k=.162　灰阶 34 / 70%</div>
+      <div><span>agenthub-app-40.svg</span>　40×40　k=.203　灰阶 30 / 66%</div>
+      <div><span>agenthub-app-48.svg</span>　48×48　k=.244　灰阶 28 / 64%</div>
+      <div><span>agenthub-app-64.svg</span>　64×64　k=.325</div>
+      <div><span>agenthub-app-128.svg</span>　128×128　k=.650</div>
+      <div><span>agenthub-app-256.svg</span>　256×256　k=1.30　主稿</div>
+      <div><span>agenthub-app.ico</span>　8 档 ico（16/20/24/32/40/48/64/128，最大 128，10575 B）</div>
+      <div><span>agenthub-app-128.ico</span>　单帧 128×128（3661 B）</div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

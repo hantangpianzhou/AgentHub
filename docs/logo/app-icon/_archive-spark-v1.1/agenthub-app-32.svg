@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="t d">
+  <title id="t">AgentHub App Icon（32）</title>
+  <desc id="d">透明底应用图标：墨色四角星芒，中央白色小星芒。</desc>
+  <g transform="translate(16.000 16.000) scale(0.12500) translate(-128 -128)">
+    <path d="M 128 12 Q 138 118 244 128 Q 138 138 128 244 Q 118 138 12 128 Q 118 118 128 12 Z" fill="#18181B"/>
+    <path d="M 128 98 Q 128 128 158 128 Q 128 128 128 158 Q 128 128 98 128 Q 128 128 128 98 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

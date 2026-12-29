@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="t d">
+  <title id="t">AgentHub — 扇形 Agent 手牌（48）</title>
+  <desc id="d">三张圆角卡片向右扇开，单色墨阶由深到浅，前排实墨白星。</desc>
+  <g transform="translate(17.05 36.4)">
+    <g transform="rotate(34)">
+      <rect x="-8.625" y="-27.375" width="17.25" height="27.375" rx="4.5" fill="#18181B" fill-opacity="0.26"/>
+    </g>
+    <g transform="rotate(17)">
+      <rect x="-8.625" y="-27.375" width="17.25" height="27.375" rx="4.5" fill="#18181B" fill-opacity="0.62"/>
+    </g>
+    <g>
+      <rect x="-8.625" y="-27.375" width="17.25" height="27.375" rx="4.5" fill="#18181B"/>
+      <g transform="translate(0 -13.7)" fill="#FFFFFF">
+        <path d="M 0 -4.5 Q 0 0 4.5 0 Q 0 0 0 4.5 Q 0 0 -4.5 0 Q 0 0 0 -4.5 Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

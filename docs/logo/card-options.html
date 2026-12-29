@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentHub · 方形卡牌草案</title>
+<style>
+  :root { --ink:#18181b; --muted:#71717a; --line:#e6e4df; --paper:#f6f5f2; --card:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:14px/1.65 "Segoe UI","Microsoft YaHei",system-ui,sans-serif; }
+  .wrap { max-width:1040px; margin:0 auto; padding:40px 28px 60px; }
+  header { display:flex; align-items:baseline; justify-content:space-between; gap:16px; border-bottom:1px solid var(--line); padding-bottom:18px; }
+  h1 { font-size:22px; font-weight:600; margin:0; }
+  header p { margin:0; color:var(--muted); font-size:13px; }
+  .pill { font-size:12px; color:#92400e; background:#fef3c7; border-radius:999px; padding:3px 10px; white-space:nowrap; }
+  section { margin-top:28px; }
+  h2 { font-size:12px; font-weight:600; margin:0 0 12px; color:var(--muted); letter-spacing:.12em; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .opt { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .opt.rec { border-color:#18181b; box-shadow:0 0 0 1px #18181b inset; }
+  .hd { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  h3 { font-size:15px; font-weight:600; margin:0; }
+  .tag { font-size:11px; border-radius:999px; padding:2px 8px; background:#f4f4f5; color:#52525b; }
+  .opt.rec .tag { background:#18181b; color:#fff; }
+  .stage { height:210px; border-radius:10px; background:#f3f3f3; border:1px solid #e7e7e7; display:flex; align-items:center; justify-content:center; margin-top:10px; }
+  .strip { display:flex; align-items:center; gap:14px; border-radius:8px; background:#f3f3f3; padding:10px 12px; margin-top:8px; }
+  .strip.dark { background:#202124; }
+  p { font-size:12px; color:#52525b; margin:10px 0 0; }
+  b { color:var(--ink); font-weight:600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>AgentHub · 方形卡牌草案</h1>
+      <p>回到卡牌符号：圆角方形卡为主，B 案三张方卡扇形叠排已定稿并接入项目；A 案单卡保留为回滚备选</p>
+    </div>
+    <span class="pill">B 案已定稿</span>
+  </header>
+
+  <section>
+    <h2>四案对比</h2>
+    <div class="grid">
+      <div class="opt">
+        <div class="hd"><h3>A · 单张黑方卡 + 白星</h3><span class="tag">备选 · 已归档</span></div>
+        <div class="stage">
+          <svg width="176" height="176" viewBox="0 0 256 256">
+            <rect x="40" y="32" width="176" height="192" rx="34" fill="#18181B"/>
+            <g transform="translate(128 128) scale(0.34) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g>
+          </svg>
+        </div>
+        <div class="strip"><svg width="16" height="16" viewBox="0 0 256 256"><rect x="40" y="32" width="176" height="192" rx="34" fill="#18181B"/><g transform="translate(128 128) scale(0.34) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g></svg><svg width="24" height="24" viewBox="0 0 256 256"><rect x="40" y="32" width="176" height="192" rx="34" fill="#18181B"/><g transform="translate(128 128) scale(0.34) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g></svg><svg width="32" height="32" viewBox="0 0 256 256"><rect x="40" y="32" width="176" height="192" rx="34" fill="#18181B"/><g transform="translate(128 128) scale(0.34) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g></svg><svg width="48" height="48" viewBox="0 0 256 256"><rect x="40" y="32" width="176" height="192" rx="34" fill="#18181B"/><g transform="translate(128 128) scale(0.34) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g></svg></div>
+        <p><b>一张方形圆角卡牌 + 中央圆头白星</b>：最贴合「一个方形的卡牌」，黑色实心块在浅任务栏稳，白星在深底也可见，16px 不碎。</p>
+      </div>
+
+      <div class="opt rec">
+        <div class="hd"><h3>B · 三张方卡扇形叠排 + 白星</h3><span class="tag">定稿</span></div>
+        <div class="stage">
+          <svg width="176" height="176" viewBox="0 0 256 256">
+            <g transform="translate(128 128) scale(0.94) translate(-108 -134)">
+              <g transform="translate(84 222) rotate(32)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B" fill-opacity="0.26"/></g>
+              <g transform="translate(84 222) rotate(16)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B" fill-opacity="0.62"/></g>
+              <g transform="translate(84 222)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B"/></g>
+              <g transform="translate(84 140) scale(0.30) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g>
+            </g>
+          </svg>
+        </div>
+        <div class="strip"><svg width="16" height="16" viewBox="0 0 256 256"><g transform="translate(128 128) scale(0.94) translate(-108 -134)"><g transform="translate(84 222) rotate(32)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B" fill-opacity="0.44"/></g><g transform="translate(84 222) rotate(16)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B" fill-opacity="0.78"/></g><g transform="translate(84 222)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B"/></g><g transform="translate(84 140) scale(0.30) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g></g></svg><svg width="24" height="24" viewBox="0 0 256 256"><g transform="translate(128 128) scale(0.94) translate(-108 -134)"><g transform="translate(84 222) rotate(32)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B" fill-opacity="0.40"/></g><g transform="translate(84 222) rotate(16)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B" fill-opacity="0.74"/></g><g transform="translate(84 222)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B"/></g><g transform="translate(84 140) scale(0.30) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g></g></svg><svg width="32" height="32" viewBox="0 0 256 256"><g transform="translate(128 128) scale(0.94) translate(-108 -134)"><g transform="translate(84 222) rotate(32)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B" fill-opacity="0.34"/></g><g transform="translate(84 222) rotate(16)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B" fill-opacity="0.70"/></g><g transform="translate(84 222)"><rect x="-74" y="-164" width="148" height="164" rx="30" fill="#18181B"/></g><g transform="translate(84 140) scale(0.30) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g></g></svg></div>
+        <p><b>黑 / 62% 灰 / 26% 浅灰三张方卡向右扇开</b>：延续上一轮「两个浅灰、扑克牌排列」的墨阶层次，但主体换成方形卡牌。</p>
+      </div>
+
+      <div class="opt">
+        <div class="hd"><h3>C · 三张方卡平叠错位</h3><span class="tag">不旋转</span></div>
+        <div class="stage">
+          <svg width="176" height="176" viewBox="0 0 256 256">
+            <g transform="translate(128 128) scale(0.82) translate(-128 -128)">
+              <rect x="112" y="44" width="130" height="144" rx="28" fill="#18181B" fill-opacity="0.26"/>
+              <rect x="78" y="68" width="130" height="144" rx="28" fill="#18181B" fill-opacity="0.62"/>
+              <rect x="44" y="92" width="130" height="144" rx="28" fill="#18181B"/>
+              <g transform="translate(109 164) scale(0.27) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g>
+            </g>
+          </svg>
+        </div>
+        <div class="strip"><svg width="16" height="16" viewBox="0 0 256 256"><g transform="translate(128 128) scale(0.82) translate(-128 -128)"><rect x="112" y="44" width="130" height="144" rx="28" fill="#18181B" fill-opacity="0.44"/><rect x="78" y="68" width="130" height="144" rx="28" fill="#18181B" fill-opacity="0.78"/><rect x="44" y="92" width="130" height="144" rx="28" fill="#18181B"/><g transform="translate(109 164) scale(0.27) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g></g></svg><svg width="24" height="24" viewBox="0 0 256 256"><g transform="translate(128 128) scale(0.82) translate(-128 -128)"><rect x="112" y="44" width="130" height="144" rx="28" fill="#18181B" fill-opacity="0.40"/><rect x="78" y="68" width="130" height="144" rx="28" fill="#18181B" fill-opacity="0.74"/><rect x="44" y="92" width="130" height="144" rx="28" fill="#18181B"/><g transform="translate(109 164) scale(0.27) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g></g></svg><svg width="32" height="32" viewBox="0 0 256 256"><g transform="translate(128 128) scale(0.82) translate(-128 -128)"><rect x="112" y="44" width="130" height="144" rx="28" fill="#18181B" fill-opacity="0.34"/><rect x="78" y="68" width="130" height="144" rx="28" fill="#18181B" fill-opacity="0.70"/><rect x="44" y="92" width="130" height="144" rx="28" fill="#18181B"/><g transform="translate(109 164) scale(0.27) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#FFFFFF"/></g></g></svg></div>
+        <p><b>三张方卡同向斜向平叠</b>：轮廓更规整、无旋转叠角，像一叠牌自然错开；白星在前卡中心。</p>
+      </div>
+
+      <div class="opt">
+        <div class="hd"><h3>D · 单张黑方卡 + 透明星孔</h3><span class="tag">纯负形对照</span></div>
+        <div class="stage">
+          <svg width="176" height="176" viewBox="0 0 256 256">
+            <defs><mask id="hole"><rect width="256" height="256" fill="#fff"/><g transform="translate(128 128) scale(0.34) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#000"/></g></mask></defs>
+            <rect x="40" y="32" width="176" height="192" rx="34" fill="#18181B" mask="url(#hole)"/>
+          </svg>
+        </div>
+        <div class="strip"><svg width="24" height="24" viewBox="0 0 256 256"><defs><mask id="h2"><rect width="256" height="256" fill="#fff"/><g transform="translate(128 128) scale(0.34) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#000"/></g></mask></defs><rect x="40" y="32" width="176" height="192" rx="34" fill="#18181B" mask="url(#h2)"/></svg><svg width="32" height="32" viewBox="0 0 256 256"><defs><mask id="h3"><rect width="256" height="256" fill="#fff"/><g transform="translate(128 128) scale(0.34) translate(-128 -128)"><path d="M 118 16 A 10 10 0 0 1 138 16 C 138 86 172 118 240 118 A 10 10 0 0 1 240 138 C 172 138 138 172 138 240 A 10 10 0 0 1 118 240 C 118 172 84 138 16 138 A 10 10 0 0 1 16 118 C 84 118 118 86 118 16 Z" fill="#000"/></g></mask></defs><rect x="40" y="32" width="176" height="192" rx="34" fill="#18181B" mask="url(#h3)"/></svg></div>
+        <p><b>黑方卡挖空星形</b>：浅底等同白星，深底星孔也变黑、整块融进背景；作对照不推荐。</p>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>
