@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>AgentHub.Tests</AssemblyName>
+    <RootNamespace>AgentHub.Tests</RootNamespace>
+    <IsPackable>false</IsPackable>
+    <!-- 主项目也会生成 ApplicationConfiguration 类；这里禁用自动生成，
+         改由 Program.cs 手动初始化 WinForms，避免同名类型冲突（CS0436） -->
+    <ApplicationHighDpiMode></ApplicationHighDpiMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- 引用主项目而非复制源码：测试自动跟随主项目代码变化，
+         internal 类型通过主项目的 InternalsVisibleTo 访问 -->
+    <ProjectReference Include="..\..\AgentHub.csproj" />
+  </ItemGroup>
+</Project>
