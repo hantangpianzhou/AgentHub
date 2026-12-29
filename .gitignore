@@ -1,6 +1,8 @@
 # build output
 bin/
 obj/
+dist/
+dist-win10/
 .vs/
 *.user
 *.suo
@@ -12,7 +14,16 @@ crash.log
 # local screenshots
 *.png
 !docs/*.png
+*.jpg
+
+# 仓库根的散落设计源文件与素材检索目录（正式设计资产在 docs/logo/ 与 assets/）
+/*.miora
+searched-images/
 
 # OS
 Thumbs.db
 desktop.ini
+
+# 本地构建产物与个人笔记
+publish/
+.workbuddy/

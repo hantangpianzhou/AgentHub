@@ -8,12 +8,27 @@
     <AssemblyName>AgentHub</AssemblyName>
     <RootNamespace>AgentHub</RootNamespace>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ApplicationIcon>assets\agenthub-app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
     <Version>0.1.0</Version>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="assets\agenthub-app.ico" LogicalName="AgentHub.app.ico" />
+    <EmbeddedResource Include="agents.default.json" LogicalName="AgentHub.agents.json" />
+  </ItemGroup>
+  <ItemGroup>
     <None Update="agents.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>Never</CopyToPublishDirectory>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- 测试工程放在仓库内，必须排除，否则会被默认通配编译进主程序集 -->
+    <Compile Remove="tests\**" />
+    <None Remove="tests\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- 测试工程需要访问 internal 类型（AgentHost / CommonAgents / MainForm 等） -->
+    <InternalsVisibleTo Include="AgentHub.Tests" />
   </ItemGroup>
 </Project>

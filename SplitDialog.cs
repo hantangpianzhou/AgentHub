@@ -12,13 +12,17 @@ internal sealed class SplitDialog : Form
     public SplitDialog(List<(string Key, string Title)> agents, IEnumerable<string> preselect)
     {
         Text = "选择要同屏显示的 Agent";
+        // 与其它窗口统一图标，避免对话框标题栏回落到系统默认图标
+        Icon = AppIcon.Load();
+        AutoScaleDimensions = new SizeF(96F, 96F);
+        AutoScaleMode = AutoScaleMode.Dpi;
         FormBorderStyle = FormBorderStyle.FixedDialog;
         StartPosition = FormStartPosition.CenterParent;
         MaximizeBox = false;
         MinimizeBox = false;
         ClientSize = new Size(320, 60 + agents.Count * 34 + 50);
-        BackColor = Color.FromArgb(28, 28, 32);
-        ForeColor = Color.White;
+        BackColor = UiTheme.WindowBack;
+        ForeColor = UiTheme.WindowText;
         Font = new Font("Microsoft YaHei UI", 9.5f);
 
         var y = 18;
@@ -31,7 +35,8 @@ internal sealed class SplitDialog : Form
                 Left = 24,
                 Top = y,
                 Width = 260,
-                ForeColor = Color.White,
+                ForeColor = UiTheme.WindowText,
+                BackColor = UiTheme.WindowBack,
                 Checked = preselect.Contains(a.Key)
             };
             Controls.Add(cb);
@@ -45,12 +50,9 @@ internal sealed class SplitDialog : Form
             DialogResult = DialogResult.OK,
             Left = ClientSize.Width - 170,
             Top = y + 10,
-            Width = 70,
-            BackColor = Color.FromArgb(60, 60, 70),
-            ForeColor = Color.White,
-            FlatStyle = FlatStyle.Flat
+            Width = 70
         };
-        ok.FlatAppearance.BorderColor = Color.FromArgb(90, 90, 100);
+        StyleButton(ok);
 
         var cancel = new Button
         {
@@ -58,12 +60,9 @@ internal sealed class SplitDialog : Form
             DialogResult = DialogResult.Cancel,
             Left = ClientSize.Width - 90,
             Top = y + 10,
-            Width = 66,
-            BackColor = Color.FromArgb(45, 45, 52),
-            ForeColor = Color.White,
-            FlatStyle = FlatStyle.Flat
+            Width = 66
         };
-        cancel.FlatAppearance.BorderColor = Color.FromArgb(80, 80, 90);
+        StyleButton(cancel);
 
         Controls.Add(ok);
         Controls.Add(cancel);
@@ -77,5 +76,23 @@ internal sealed class SplitDialog : Form
                 if (cb.Checked && cb.Tag is string key)
                     SelectedKeys.Add(key);
         };
+    }
+
+    private static void StyleButton(Button b)
+    {
+        b.FlatStyle = FlatStyle.Flat;
+        b.FlatAppearance.BorderColor = UiTheme.ButtonBorder;
+        b.FlatAppearance.BorderSize = 1;
+        b.FlatAppearance.MouseOverBackColor = UiTheme.HoverBackground;
+        b.FlatAppearance.MouseDownBackColor = UiTheme.ActiveBackground;
+        b.BackColor = UiTheme.ButtonBack;
+        b.ForeColor = UiTheme.WindowText;
+        b.UseVisualStyleBackColor = false;
+    }
+
+    protected override void OnHandleCreated(EventArgs e)
+    {
+        base.OnHandleCreated(e);
+        UiTheme.ApplyTitleBar(Handle);
     }
 }
