@@ -221,17 +221,29 @@ internal sealed class AgentHost
             // 让容器先显示出来（内容随后由 ForceRepaint 补上）。
             Changed?.Invoke();
 
-            // Electron 重新挂载后常常首帧是黑的，等它自己重绘一次
-            await Task.Delay(FrameRecovery.RepaintFirstDelayMs, ct);
-            ForceRepaint();
-            await Task.Delay(FrameRecovery.RepaintSecondDelayMs, ct);
-            ForceRepaint();
+            // Electron 重新挂载后常常首帧是黑的。与其盲等固定时长（800+1500ms），
+            // 不如自适应轮询：抓到有效内容帧立即继续——内容正常时省下全部固定等待；
+            // 仍是异常帧才反复重绘，超时后再按最后一帧判定是否需要自动重挂。
+            // 白帧不算卡死：刚挂载时的白页通常是正常加载中，等它自己出内容即可。
+            // 抓帧在后台线程执行（挂载后紧接着就是一轮全窗口 PrintWindow）。
+            var frameSw = Stopwatch.StartNew();
+            var lastCaptureBrokenBlack = false;
+            while (true)
+            {
+                await Task.Delay(FrameRecovery.MountFramePollMs, ct);
+                ForceRepaint();
 
-            // 两次重绘后仍是纯黑帧，说明 Electron 渲染卡死了；自动重挂一次（等效手动「重连」）。
-            // 白帧不算：刚挂载时的白页通常是正常加载中
-            // 抓帧同样放后台线程（挂载后紧接着就是一次全窗口 PrintWindow）
-            var embedCapture = await CaptureFrameAsync(ct);
-            if (embedCapture is not null && embedCapture.Value.Verdict.Broken && embedCapture.Value.Verdict.Black)
+                var capture = await CaptureFrameAsync(ct);
+                if (capture is not null)
+                {
+                    if (!capture.Value.Verdict.Broken) break; // 已渲染出内容，不再等
+                    lastCaptureBrokenBlack = capture.Value.Verdict.Black;
+                }
+                if (frameSw.ElapsedMilliseconds >= FrameRecovery.MountFrameTimeoutMs) break;
+            }
+
+            // 超时后最后一帧仍是纯黑，说明 Electron 渲染卡死了；自动重挂一次（等效手动「重连」）。
+            if (lastCaptureBrokenBlack)
             {
                 // 重挂要在 UI 线程做（Detach / EmbedAsync 操作窗口与控件）
                 if (!EnsureOnUiThread("启动后自动重挂")) return;
@@ -819,8 +831,8 @@ internal sealed class AgentHost
     // 黑帧检测/重挂阈值集中定义：启动挂载路径与闲置看门狗共用，避免魔法数字散落、便于调参与文档对齐
     private static class FrameRecovery
     {
-        public const int RepaintFirstDelayMs = 800;      // 挂载后首次重绘前等待
-        public const int RepaintSecondDelayMs = 1_500;   // 二次重绘前等待
+        public const int MountFramePollMs = 400;         // 挂载后首帧轮询间隔（抓到内容帧立即继续）
+        public const int MountFrameTimeoutMs = 4_000;    // 挂载后首帧轮询超时，超时按最后一帧判定
         public const int DetachSettleDelayMs = 300;      // 脱离后等待窗口恢复稳定
         public const int PostRemountObserveMs = 800;     // 重挂后二次观测等待
         public const int IdleCheckIntervalMs = 8_000;    // 闲置看门狗两次抓帧最小间隔
